@@ -1,10 +1,12 @@
-# Hi, I'm css521
+![css521 · AI Agent Infrastructure Engineer](images/agent-infrastructure.png)
 
-I'm a software engineer working on AI coding agents and copilots. My focus is **agent infrastructure**, from Linux sandboxes on Kubernetes to the tools that let an agent start an application and test it in a browser.
+**I build the infrastructure that lets AI coding agents and copilots run, test, and debug software.**
 
-When a test passes on the second try, I want to know what changed. Was it the patch, or a dependency the agent installed on its first attempt? When I compare coding models, I give each one the same starting environment and replay the steps from a real bug report before and after the fix.
+**Collaborator** · [Alibaba Open Code Review (OCR)](https://github.com/alibaba/open-code-review)
 
-I'm also a **Collaborator** on [Alibaba Open Code Review (OCR)](https://github.com/alibaba/open-code-review).
+My focus is **sandbox orchestration on Kubernetes**. A bug as simple as a setting that disappears after a page refresh can span the browser, API, and database. I bring those pieces together in an isolated Linux environment so an agent can trace the failure and verify the fix end to end.
+
+The same infrastructure supports **agent evaluation**. Each model gets a fresh copy of the same environment and a real issue to solve. I compare the patches by replaying the steps that originally triggered the bug.
 
 ## Selected projects
 

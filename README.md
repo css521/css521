@@ -2,11 +2,16 @@
 
 **AI Agent & AI Copilot Engineer** · **Collaborator** on [Alibaba Open Code Review (OCR)](https://github.com/alibaba/open-code-review)
 
-I build AI coding assistants and the systems they use to run and verify code. I work on how an agent gathers context for a review, runs a change in a Linux sandbox, and checks the result in a browser. I also evaluate coding models on real software issues, tracing failures back to the patch, the tools, or the environment.
+I specialize in **AI agent infrastructure (Agent Infra)**. I build the systems that let coding agents take a repository from a fresh checkout to a running application and verify their changes end to end. I work primarily in **Go, Java, and Rust**.
 
-I work primarily in **Go, Rust, and Java**. My infrastructure work centers on **Linux and Kubernetes**, and I use the **Model Context Protocol (MCP)** to give agents access to tools and environment history.
+## What I work on
 
-I've reviewed [**80+ pull requests**](https://github.com/alibaba/open-code-review/pulls?q=is%3Apr+reviewed-by%3Acss521+-author%3Acss521) for **OCR**, spanning its AI review engine, command-line interface, and continuous integration workflows.
+- **Sandbox orchestration.** I build and manage isolated Linux environments on Kubernetes, bringing up the services and databases an agent needs to run a project.
+- **Tool integration.** I connect agents to development tools and browsers through command-line interfaces and the Model Context Protocol (MCP), so they can run tests and inspect application behavior.
+- **Reliability and recovery.** I use logs and tool-call traces to diagnose failed runs. I also build snapshot and rollback tools so agents can retry from a known working state.
+- **Agent evaluation.** I compare coding models on real repository issues and use integration tests and browser workflows to check whether their changes solve the problem.
+
+On **Open Code Review**, I've reviewed [**80+ pull requests**](https://github.com/alibaba/open-code-review/pulls?q=is%3Apr+reviewed-by%3Acss521+-author%3Acss521) across the AI review engine, CLI, and CI workflows.
 
 ## My projects
 

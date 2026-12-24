@@ -1,12 +1,12 @@
-[![css521 · Agent Infra · I build AI agents and their undo button.](images/rewind.png)](https://github.com/css521/agentenv)
+![css521 · Agent Infra · Runtimes, Sandboxes, Evaluation](images/agent-infra.png)
 
-I asked Claude Code to **delete its own executable**. Halfway through [the demo](https://github.com/css521/agentenv/blob/main/docs/claude-rewind.gif), `claude --version` fails with `command not found`.
+I'm an **Agent Infrastructure Engineer**. I build the runtimes that coordinate tool calls for AI coding agents and copilots. I also orchestrate Linux sandboxes on Kubernetes so agents can start real services and run integration tests in isolation.
 
-Linux kept the process alive after the file was gone. Claude Code called [agentenv](https://github.com/css521/agentenv) over MCP and rolled back the filesystem. **It got the binary back and kept the conversation.**
+**How do you reproduce an agent's environment?** Checking out the same Git commit gets you the code. It won't bring back the compiler the agent replaced or the system packages it removed.
 
-I used to build cloud IDEs for developers. Today I build **AI coding agents and copilots**, along with the Kubernetes sandboxes where they run applications and test changes.
+That's why I built [agentenv](https://github.com/css521/agentenv). In [one experiment](https://github.com/css521/agentenv/blob/main/docs/claude-rewind.gif), I asked Claude Code to delete its own executable. The running process could still call agentenv over MCP to **rewind the filesystem without losing the conversation**.
 
-**What will an agent check on its own?** I give different models the same bug report and compare their tool calls. Do they stop at a passing unit test, or do they start the app and retrace the user's steps?
+For **agent evaluation**, I give different models the same bug report and compare their tool calls. Do they stop at a passing unit test, or do they start the app and retrace the user's steps?
 
 **Collaborator** · [Alibaba OpenCodeReview (OCR)](https://github.com/alibaba/open-code-review)
 

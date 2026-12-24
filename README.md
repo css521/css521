@@ -1,12 +1,12 @@
-![css521 · AI Agent Infrastructure Engineer](images/agent-infrastructure.png)
+![css521 · AI Agents & Agent Infrastructure](images/agent-infrastructure.png)
 
-**I build the infrastructure that lets AI coding agents and copilots run, test, and debug software.**
+I build **AI agents and coding copilots**. I'm especially interested in how an agent finds its way around an unfamiliar codebase, chooses the right tools, and revises its plan when a test fails.
+
+My work on **agent infrastructure** gives those agents a place to experiment. I build isolated Linux environments on Kubernetes where an agent can run an application, try different fixes in parallel, and check the result in a browser.
+
+I'm also exploring **how AI models use context**. In code review, for example, when does seeing more of the repository help a model catch a bug, and when does it just add noise? I use real open source issues to compare what different agents read, what they try, and what they miss.
 
 **Collaborator** · [Alibaba Open Code Review (OCR)](https://github.com/alibaba/open-code-review)
-
-My focus is **sandbox orchestration on Kubernetes**. A bug as simple as a setting that disappears after a page refresh can span the browser, API, and database. I bring those pieces together in an isolated Linux environment so an agent can trace the failure and verify the fix end to end.
-
-The same infrastructure supports **agent evaluation**. Each model gets a fresh copy of the same environment and a real issue to solve. I compare the patches by replaying the steps that originally triggered the bug.
 
 ## Selected projects
 

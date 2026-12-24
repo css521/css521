@@ -1,4 +1,4 @@
-![css521 · AI Agents & Agent Infrastructure](images/agent-infrastructure.png)
+![css521 · AI Agents & Agent Infrastructure](images/ai-agents-and-infrastructure.png)
 
 I build **AI agents and coding copilots**. I'm especially interested in how an agent finds its way around an unfamiliar codebase, chooses the right tools, and revises its plan when a test fails.
 

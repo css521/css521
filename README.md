@@ -6,15 +6,7 @@ I build AI coding assistants and the systems they use to run and verify code. I 
 
 I work primarily in **Go, Rust, and Java**. My infrastructure work centers on **Linux and Kubernetes**, and I use the **Model Context Protocol (MCP)** to give agents access to tools and environment history.
 
-## Open Code Review (OCR) · AI-assisted code review
-
-Before a migration, the code you most want to review may have gone untouched for years. I added **`ocr scan`** so developers can review a file, a directory, or an entire repository and get findings tied to specific lines. With `--preview`, you can check the scope before sending any code to the model.
-
-I gave full-file scans their own file selection, prompts, and tool budget. Both scan and diff review share the code that calls tools, manages model context, and records token usage. That lets us tune how the agent reads a large file while keeping the two review modes consistent.
-
-I've reviewed **80+ pull requests** on OCR. One addressed a subtle timing issue. If a developer edited a file during a review, the agent could read a newer version than the one in the patch. The fix gives the agent a consistent snapshot, keeping each comment tied to the code it reviewed.
-
-[My implementation of `ocr scan`](https://github.com/alibaba/open-code-review/pull/93) · [Workspace snapshot review](https://github.com/alibaba/open-code-review/pull/2282#pullrequestreview-6324331339) · [Pull requests I've reviewed](https://github.com/alibaba/open-code-review/pulls?q=is%3Apr+reviewed-by%3Acss521+-author%3Acss521)
+I've reviewed [**80+ pull requests**](https://github.com/alibaba/open-code-review/pulls?q=is%3Apr+reviewed-by%3Acss521+-author%3Acss521) for **OCR**, spanning its AI review engine, command-line interface, and continuous integration workflows.
 
 ## My projects
 
